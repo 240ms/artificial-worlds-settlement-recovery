@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.netrc
+*.key
+*.pem
+*.pfx
+/secrets/
+
+# Generated simulation and training output
+/artifacts/
+/results/
+/runs/
+/replays/
+/checkpoints/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Keep only the shared editor configuration
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/extensions.json
+*.code-workspace
+.DS_Store
+Thumbs.db
